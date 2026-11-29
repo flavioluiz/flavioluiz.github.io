@@ -48,7 +48,7 @@ Os horários e prazos publicados no Google Classroom são os definitivos. O Q3 f
 | Q5 | 26/10 | 04/11 | Diagramas de Bode e Nyquist |
 | Q6 | 09/11 | 16/11 | Controladores P, PI, PD e PID |
 | Q7 | 16/11 | 23/11 | Lugar das raízes, sensibilidade e compensadores |
-| Q8 | 23/11 | 30/11 | Controle em espaço de estados e revisão integradora |
+| Q8 | **29/11, publicado** | **06/12** | Controle em espaço de estados e revisão integradora |
 
 ### Listas em dupla
 
@@ -57,12 +57,16 @@ Os horários e prazos publicados no Google Classroom são os definitivos. O Q3 f
 | L1 | **14/09, publicada** | **05/10** | Modelagem, linearização e transformada de Laplace |
 | L2 | **Publicada no Classroom e disponível no site** | **18/10** | Funções de transferência, resposta temporal e estabilidade |
 | L3 | 27/10 | 15/11 | Resposta em frequência, margens e critério de Nyquist |
-| L4 | 17/11 | 06/12 | PID, lugar das raízes, sensibilidade e projeto de compensadores |
+| L4 | **29/11, publicada** | **06/12, às 23h59** | PID, lugar das raízes, sensibilidade e projeto de compensadores |
 
 - 📄 **[Lista 1 - enunciado (PDF)](../courses/as765/2026/lista-01-modelagem-linearizacao-laplace.pdf)**
 - 💻 **[Lista 1 - roteiro inicial MATLAB](../courses/as765/2026/l1-esqueleto.m)**
 - 📄 **[Lista 2 - enunciado (PDF)](../courses/as765/2026/lista-02-transferencia-resposta-estabilidade.pdf)**
 - 💻 **[Lista 2 - roteiro inicial MATLAB](../courses/as765/2026/l2-esqueleto.m)**
+- 📄 **[Lista 4 - enunciado (PDF)](../courses/as765/2026/lista-04-pid-lgr-sensibilidade.pdf)**
+- 💻 **[Lista 4 - roteiro MATLAB](../courses/as765/2026/l4_esqueleto.m)** — já traz a simulação, a tabela e os gráficos do Problema 1.
+
+> 📌 A **L4** e o **Q8** foram publicados no Classroom em **29/11**, com entrega até **domingo, 06/12**. A L4 foi simplificada para servir também de estudo para a prova de 07/12.
 
 ## Preparação para a prova
 

@@ -17,11 +17,11 @@
 
 ## Avaliação
 
-> 📌 **Prova 1:** realizada presencialmente em **22/09/2026**, das **10h00 às 12h00**.
+> 📌 **Exame final:** não haverá prova. O exame será um **trabalho final**, com entrega até **11/12/2026**. O **[roteiro (PDF)](../courses/MVO20/2026/trabalho-final-mvo20-2026.pdf)** e os horários de atendimento estão na seção *Exame final*, ao fim da página.
 
 - **1º bimestre**: listas de exercícios (30%) e avaliação escrita presencial (70%); prova em 22/09/2026, das 10h00 às 12h00.
 - **2º bimestre**: listas de exercícios (30%) e avaliação escrita (70%); prova em 24/11/2026.
-- **Exame final**: prova escrita, em data a confirmar conforme o calendário acadêmico.
+- **Exame final**: trabalho final de modelagem e resposta em frequência, com entrega até 11/12/2026. Substitui a prova e o trabalho previstos anteriormente.
 - **Média final**: média aritmética da média do primeiro bimestre, da média do segundo bimestre e do exame final.
 
 ## Cronograma e Material das Aulas
@@ -273,6 +273,9 @@ Sem atividades letivas em **29/09 e 02/10**.
 | 20/11 | **Feriado — sem aula.** | Sem aula |
 | 24/11 | **Avaliação do segundo bimestre.** | Agendada |
 | 27/11 | **Atividade a definir.** | A definir |
+| 04/12, 10h | Atendimento de dúvidas sobre o trabalho final, com Vitor Borges Santos. | Agendar por e-mail |
+| 08/12, 10h | Atendimento de dúvidas sobre o trabalho final, com Vitor Borges Santos. | Agendar por e-mail |
+| 11/12 | **Entrega do trabalho final (exame).** | Prazo |
 
 ---
 
@@ -451,4 +454,21 @@ Avaliação escrita do segundo bimestre.
 
 ---
 
-*Última atualização: 19/11/2026*
+### **EXAME FINAL** — trabalho final, entrega até 11/12/2026
+
+O exame final será um trabalho de **modelagem e resposta em frequência** de uma semi-asa do X-HALE, aeronave muito flexível desenvolvida no Laboratório de Novos Conceitos em Aeronáutica (LNCA) do ITA. A asa é discretizada em barras rígidas e modelada pela formulação de Euler–Lagrange. O trabalho percorre a modelagem não linear, o equilíbrio e a linearização, a resposta em frequência, a comparação entre os modelos linear e não linear e o lugar das raízes com realimentação de velocidade. Ele substitui a prova e o trabalho que estavam previstos para o exame.
+
+- 📄 **[Roteiro do trabalho final (PDF)](../courses/MVO20/2026/trabalho-final-mvo20-2026.pdf)**
+- **Entrega**: até **11/12/2026**, em um arquivo `NOME_SOBRENOME_TRABALHOFINAL_MVO20.zip` com o relatório em PDF e o código MATLAB, conforme o roteiro.
+- **Preparação do roteiro**: Vitor Borges Santos, doutorando em estágio docência.
+
+**Atendimento de dúvidas** com o Vitor, em local a combinar (online ou presencial):
+
+- **sexta-feira, 04/12/2026, às 10h**;
+- **terça-feira, 08/12/2026, às 10h**.
+
+Para agendar ou tirar dúvidas, escreva para **vitor.santos@ga.ita.br**.
+
+---
+
+*Última atualização: 29/11/2026*
