@@ -45,9 +45,9 @@ Os horários e prazos publicados no Google Classroom são os definitivos. O Q3 f
 | Q2 | 21/09, publicado | 28/09 | Laplace, funções de transferência e diagramas de blocos |
 | Q3 | 04/10, publicado | 12/10 | Resposta temporal |
 | Q4 | 04/10, publicado | 18/10 | Estabilidade e critério de Routh-Hurwitz |
-| Q5 | 26/10 | 04/11 | Diagramas de Bode e Nyquist |
-| Q6 | 09/11 | 16/11 | Controladores P, PI, PD e PID |
-| Q7 | 16/11 | 23/11 | Lugar das raízes, sensibilidade e compensadores |
+| Q5 | 26/10, publicado | 04/11 | Diagramas de Bode e Nyquist |
+| Q6 | 09/11, publicado | 16/11 | Controladores P, PI, PD e PID |
+| Q7 | 16/11, publicado | 23/11 | Lugar das raízes, sensibilidade e compensadores |
 | Q8 | **29/11, publicado** | **06/12** | Controle em espaço de estados e revisão integradora |
 
 ### Listas em dupla
