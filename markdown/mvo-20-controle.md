@@ -26,9 +26,7 @@
 
 ## Cronograma e Material das Aulas
 
-> 🗓️ **Cronograma atualizado em 06/11/2026:** não haverá aula em **06/11**. A reposição será incorporada ao encontro de **17/11, das 08h às 12h**.
->
-> A **Aula 21** começou em **30/10** e foi concluída em **03/11**. As próximas aulas serão em **10/11 (Aula 22)**, **13/11 (Aula 23)** e **17/11 (Aulas 24 e 25)**. Os slides de todas elas estão disponíveis abaixo. **Prova 2: realizada em 24/11.**
+> 🗓️ **Situação em 29/11/2026:** o conteúdo da disciplina foi concluído em **17/11** (Aulas 24 e 25, incluindo a reposição de 06/11) e a **Prova 2** foi realizada em **24/11**. O **exame final** é um trabalho, com entrega até **11/12/2026**; veja a seção *Exame final*, ao fim da página.
 
 ### **AULA 01** — iniciada em 04/08/2026; concluída em 07/08/2026 — Introdução e Modelagem Mecânica
 
@@ -265,11 +263,11 @@ Sem atividades letivas em **29/09 e 02/10**.
 | 27/10 | Frequências de cruzamento e margens de ganho e fase. | Ministrada |
 | 30/10 | Conclusão de resposta em frequência e margens; início da Aula 21 — ações P, PI, PD e PID. | Ministrada |
 | 03/11 | Conclusão da Aula 21 — ações P, PI, PD e PID. | Ministrada |
-| 06/11 | **Sem aula; reposição em 17/11.** | Reposição agendada |
-| 10/11 | Aula 22 — projeto e sintonia de controladores PI/PID. | Prevista |
-| 13/11 | Aula 23 — saturação, *anti-windup*, derivada filtrada e implementação digital. | Prevista |
-| 17/11, 08h–10h | Aula 24 — lugar das raízes: fundamentos e regras de construção. | Prevista |
-| 17/11, 10h–12h | Aula 25 — lugar das raízes: desempenho, projeto e revisão para a prova. | Prevista |
+| 06/11 | **Sem aula; reposição em 17/11.** | Reposta em 17/11 |
+| 10/11 | Aula 22 — projeto e sintonia de controladores PI/PID. | Ministrada |
+| 13/11 | Aula 23 — saturação, *anti-windup*, derivada filtrada e implementação digital. | Ministrada |
+| 17/11, 08h–10h | Aula 24 — lugar das raízes: fundamentos e regras de construção. | Ministrada |
+| 17/11, 10h–12h | Aula 25 — lugar das raízes: desempenho, projeto e revisão para a prova. | Ministrada |
 | 20/11 | **Feriado — sem aula.** | Sem aula |
 | 24/11 | **Avaliação do segundo bimestre.** | Realizada |
 | 04/12, 10h | Atendimento de dúvidas sobre o trabalho final, com Vitor Borges Santos. | Agendar por e-mail |
@@ -380,7 +378,7 @@ Sem atividades letivas em **29/09 e 02/10**.
 
 ---
 
-### **AULA 22** — prevista para 10/11/2026 — Projeto e Sintonia de Controladores PI/PID
+### **AULA 22** — ministrada em 10/11/2026 — Projeto e Sintonia de Controladores PI/PID
 
 **Conteúdo**:
 - projeto por modelos simplificados e comparação de coeficientes;
@@ -395,7 +393,7 @@ Sem atividades letivas em **29/09 e 02/10**.
 
 ---
 
-### **AULA 23** — prevista para 13/11/2026 — Saturação, Anti-windup e Derivada Filtrada
+### **AULA 23** — ministrada em 13/11/2026 — Saturação, Anti-windup e Derivada Filtrada
 
 **Conteúdo**:
 - limites do atuador, windup, back-calculation e integração condicional;
@@ -410,7 +408,7 @@ Sem atividades letivas em **29/09 e 02/10**.
 
 ---
 
-### **AULA 24** — prevista para 17/11/2026, das 08h às 10h — Lugar das Raízes: Fundamentos
+### **AULA 24** — ministrada em 17/11/2026, das 08h às 10h — Lugar das Raízes: Fundamentos
 
 **Conteúdo**:
 - equação característica, condições de ângulo e módulo;
@@ -425,7 +423,7 @@ Sem atividades letivas em **29/09 e 02/10**.
 
 ---
 
-### **AULA 25** — prevista para 17/11/2026, das 10h às 12h — Lugar das Raízes: Desempenho, Projeto e Revisão
+### **AULA 25** — ministrada em 17/11/2026, das 10h às 12h — Lugar das Raízes: Desempenho, Projeto e Revisão
 
 Última aula de conteúdo antes da prova de **24/11**.
 
