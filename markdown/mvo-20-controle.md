@@ -28,7 +28,7 @@
 
 > 🗓️ **Cronograma atualizado em 06/11/2026:** não haverá aula em **06/11**. A reposição será incorporada ao encontro de **17/11, das 08h às 12h**.
 >
-> A **Aula 21** começou em **30/10** e foi concluída em **03/11**. As próximas aulas serão em **10/11 (Aula 22)**, **13/11 (Aula 23)** e **17/11 (Aulas 24 e 25)**. Os slides de todas elas estão disponíveis abaixo. **Prova 2: 24/11. Atividade de 27/11: a definir.**
+> A **Aula 21** começou em **30/10** e foi concluída em **03/11**. As próximas aulas serão em **10/11 (Aula 22)**, **13/11 (Aula 23)** e **17/11 (Aulas 24 e 25)**. Os slides de todas elas estão disponíveis abaixo. **Prova 2: realizada em 24/11.**
 
 ### **AULA 01** — iniciada em 04/08/2026; concluída em 07/08/2026 — Introdução e Modelagem Mecânica
 
@@ -271,8 +271,7 @@ Sem atividades letivas em **29/09 e 02/10**.
 | 17/11, 08h–10h | Aula 24 — lugar das raízes: fundamentos e regras de construção. | Prevista |
 | 17/11, 10h–12h | Aula 25 — lugar das raízes: desempenho, projeto e revisão para a prova. | Prevista |
 | 20/11 | **Feriado — sem aula.** | Sem aula |
-| 24/11 | **Avaliação do segundo bimestre.** | Agendada |
-| 27/11 | **Atividade a definir.** | A definir |
+| 24/11 | **Avaliação do segundo bimestre.** | Realizada |
 | 04/12, 10h | Atendimento de dúvidas sobre o trabalho final, com Vitor Borges Santos. | Agendar por e-mail |
 | 08/12, 10h | Atendimento de dúvidas sobre o trabalho final, com Vitor Borges Santos. | Agendar por e-mail |
 | 11/12 | **Entrega do trabalho final (exame).** | Prazo |
@@ -445,7 +444,7 @@ Para executar os exemplos, extraia o ZIP mantendo a pasta `Figuras` e abra o arq
 
 ---
 
-### **PROVA 2** — prevista para 24/11/2026
+### **PROVA 2** — realizada em 24/11/2026
 
 Avaliação escrita do segundo bimestre.
 
