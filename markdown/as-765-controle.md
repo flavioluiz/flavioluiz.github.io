@@ -11,9 +11,11 @@
 - **Carga horária**: 48 horas-aula — 44 horas de conteúdo, exercícios e atividades computacionais; 4 horas de avaliação
 - **Docente**: Prof. Flávio Luiz Cardoso Ribeiro
 - **Encerramento do conteúdo**: 24/11/2026
-- **Avaliação integradora**: 14/12/2026, com duração de quatro horas-aula
+- **Avaliação integradora**: **07/12/2026, segunda-feira, às 8h**, com duração de quatro horas-aula
 
-> 🗓️ **Calendário atualizado:** a aula de PID começou em **09/11** e foi concluída em **16/11**, quando também iniciamos o lugar das raízes. Em **23/11**, concluímos o lugar das raízes e estudamos o projeto no domínio da frequência; em **terça-feira, 24/11, à tarde**, encerramos o conteúdo com controle em espaço de estados. O horário exato e a sala do encontro de 24/11 serão confirmados no ambiente da disciplina. Não houve aula em 07/10, 12/10 e 10/11, e não haverá aula em 30/11; a prova permanece em 14/12.
+> 🗓️ **Calendário atualizado:** a aula de PID começou em **09/11** e foi concluída em **16/11**, quando também iniciamos o lugar das raízes. Em **23/11**, concluímos o lugar das raízes e estudamos o projeto no domínio da frequência; em **terça-feira, 24/11, à tarde**, encerramos o conteúdo com controle em espaço de estados. O horário exato e a sala do encontro de 24/11 serão confirmados no ambiente da disciplina. Não houve aula em 07/10, 12/10 e 10/11, e não haverá aula em 30/11.
+
+> 📝 **Data da prova alterada:** a avaliação escrita integradora será em **07/12, segunda-feira, às 8h**, e não mais em 14/12. A **[lista de preparação para a prova (PDF)](../courses/as765/2026/lista-preparacao-as765-2026.pdf)** já está disponível.
 
 📋 **[Plano da Disciplina AS-765 — 2026 (PDF)](../courses/as765/2026/plano-disciplina-as765-2026.pdf)**
 
@@ -21,7 +23,7 @@
 
 - **Quatro listas de exercícios em duplas (20%)**: quatro entregas, valendo 5% da nota final cada uma.
 - **Oito quizzes individuais (20%)**: a nota dos quizzes será a média dos sete melhores resultados.
-- **Avaliação escrita integradora (60%)**: prova individual e cumulativa em 14/12, com quatro horas-aula.
+- **Avaliação escrita integradora (60%)**: prova individual e cumulativa em 07/12, às 8h, com quatro horas-aula.
 
 A nota final será calculada por
 
@@ -61,6 +63,12 @@ Os horários e prazos publicados no Google Classroom são os definitivos. O Q3 f
 - 💻 **[Lista 1 - roteiro inicial MATLAB](../courses/as765/2026/l1-esqueleto.m)**
 - 📄 **[Lista 2 - enunciado (PDF)](../courses/as765/2026/lista-02-transferencia-resposta-estabilidade.pdf)**
 - 💻 **[Lista 2 - roteiro inicial MATLAB](../courses/as765/2026/l2-esqueleto.m)**
+
+## Preparação para a prova
+
+A avaliação escrita integradora será em **07/12/2026, segunda-feira, às 8h**. A prova é presencial, individual e cobre todo o conteúdo da disciplina. A consulta é restrita ao formulário fornecido com a prova, reproduzido na última página da lista, e a uma folha de formulário elaborada pelo próprio aluno.
+
+- 📝 **[Lista de preparação para a prova (PDF)](../courses/as765/2026/lista-preparacao-as765-2026.pdf)** — 20 exercícios organizados pela ordem dos capítulos, com o formulário da prova na última página.
 
 ## Aulas e materiais publicados
 
@@ -283,7 +291,7 @@ Encontro excepcional na terça-feira, à tarde; horário exato e sala a confirma
 - **16/11 — Capítulos 9 e 10**: conclusão de PID e início do Lugar Geométrico das Raízes.
 - **23/11 — Capítulos 10 e 11**: projeto pelo lugar das raízes, funções de sensibilidade, compensadores de avanço e atraso e projeto no domínio da frequência.
 - **24/11 — Capítulo 12**: controle em espaço de estados, LQR/LQI e observadores. Encontro excepcional na terça-feira, à tarde; horário exato e sala a confirmar. Encerramento do conteúdo.
-- **14/12 — Avaliação escrita integradora**: quatro horas-aula; não haverá conteúdo novo.
+- **07/12, às 8h — Avaliação escrita integradora**: quatro horas-aula; não haverá conteúdo novo.
 
 ## Material de referência
 
@@ -293,4 +301,4 @@ Encontro excepcional na terça-feira, à tarde; horário exato e sala a confirma
 
 📚 [Material e cronograma da oferta de 2025](#as-765-controle-2025)
 
-*Última atualização: 22/11/2026*
+*Última atualização: 29/11/2026*
